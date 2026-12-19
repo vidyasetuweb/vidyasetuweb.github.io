@@ -5215,6 +5215,9 @@ Preserve correct mathematical notation even when explaining in Hindi, Odia, or a
         const applyDeviceDefaults = (target) => {
           if (!target.aiConfig.proxyUrl && devCfg.geminiProxyUrl) target.aiConfig.proxyUrl = devCfg.geminiProxyUrl;
           if (!target.videoConfig.youtubeProxyUrl && devCfg.youtubeProxyUrl) target.videoConfig.youtubeProxyUrl = devCfg.youtubeProxyUrl;
+       if (!target.aiConfig.proxyUrl && window.getAIProxyUrl) target.aiConfig.proxyUrl = window.getAIProxyUrl();
+if (!target.videoConfig.youtubeProxyUrl && window.DEFAULT_YT_WORKER_URL) target.videoConfig.youtubeProxyUrl = window.DEFAULT_YT_WORKER_URL;
+          
           if ((!target.oauthConfig || !target.oauthConfig.firebaseApiKey) && devCfg.oauthConfig) {
             target.oauthConfig = { ...def.oauthConfig, ...devCfg.oauthConfig };
           }
