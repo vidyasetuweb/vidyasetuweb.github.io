@@ -1,9 +1,29 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="google-adsense-account" content="ca-pub-7610475316367948">
+  <meta name="google-site-verification" content="vsindm07mmdsmQUMbcA7HZ_sJxL-bp7iGTR7amMWfuk" />
+  <meta name="description" content="VidyaSetu AI — Free digital classroom for Nursery to Class 12 students across CBSE, NCERT, and Odisha State Board with MathJax 3 mathematical rendering and Gemini AI.">
+  <meta name="theme-color" content="#1A1633">
+  <title>VidyaSetu AI — Free Digital Classroom (Nursery to Class 12)</title>
+
+  <!-- Global Default AI & YouTube Worker Config (Safe public URLs, no API keys) -->
+  <script>
+    window.DEFAULT_AI_PROXY_URL = "https://broad-recipe-e583.workers.dev";
+    window.DEFAULT_YT_WORKER_URL = "https://vidyasetu-youtube.sahoosanatan762.workers.dev";
+
+    window.getAIProxyUrl = function () {
+      const saved = localStorage.getItem("vidyasetu_ai_proxy_url");
+      return (saved && saved.trim()) ? saved.trim() : window.DEFAULT_AI_PROXY_URL;
+    };
+  </script>
+
+  <!-- Google AdSense -->
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7610475316367948"
      crossorigin="anonymous"></script>
+
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-YZQJMYBQ3J"></script>
   <script>
@@ -12,24 +32,20 @@
     gtag('js', new Date());
     gtag('config', 'G-YZQJMYBQ3J');
   </script>
-  <meta name="google-site-verification" content="vsindm07mmdsmQUMbcA7HZ_sJxL-bp7iGTR7amMWfuk" />
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <meta name="description" content="VidyaSetu AI — Free digital classroom for Nursery to Class 12 students across CBSE, NCERT, and Odisha State Board with MathJax 3 mathematical rendering and Gemini AI.">
-  <meta name="theme-color" content="#1A1633">
+
   <script>
-(function () {
-  try {
-    if (!localStorage.getItem('vidyasetu_firebase_config_v1')) {
-      localStorage.setItem('vidyasetu_firebase_config_v1', JSON.stringify({
-        apiKey: 'AIzaSyCd1zSNuNNviTNrUjf6ctZzQH3CvzBD3SM',
-        authDomain: 'vidyasetu-ai-60789.firebaseapp.com',
-        projectId: 'vidyasetu-ai-60789',
-        appId: '1:1096814154431:web:9908d0c4a3b612e2a52c0a'
-      }));
-    }
-  } catch (e) {}
-})();
+    (function () {
+      try {
+        if (!localStorage.getItem('vidyasetu_firebase_config_v1')) {
+          localStorage.setItem('vidyasetu_firebase_config_v1', JSON.stringify({
+            apiKey: 'AIzaSyCd1zSNuNNviTNrUjf6ctZzQH3CvzBD3SM',
+            authDomain: 'vidyasetu-ai-60789.firebaseapp.com',
+            projectId: 'vidyasetu-ai-60789',
+            appId: '1:1096814154431:web:9908d0c4a3b612e2a52c0a'
+          }));
+        }
+      } catch (e) {}
+    })();
   </script>
   <title>VidyaSetu AI — Free Digital Classroom (Nursery to Class 12)</title>
   <!-- Clean Offline-Ready Unicode Math Renderer (Zero External MathJax CDN Dependency) -->
