@@ -1,0 +1,24 @@
+# VidyaSetu AI
+
+> VidyaSetu AI is a free digital classroom web platform for Nursery to Class 12 students across India.
+
+## Overview
+VidyaSetu AI provides structured learning resources, notes, study tools, and AI-powered assistance to help school students understand concepts easily and prepare for exams—all accessible for free on mobile and desktop browsers.
+
+## Curricula & Boards Covered
+- **CBSE** & **NCERT**
+- **ICSE / ISC**
+- **Odisha State Board** (BSE Odisha & CHSE Odisha)
+
+## Classes
+- Nursery to Class 12
+
+## Supported Languages
+- English
+- Hindi
+- Odia
+- Bengali
+
+## Key Links
+- [VidyaSetu AI Home](https://vidyasetuweb.github.io/)
+- [Sitemap](https://vidyasetuweb.github.io/sitemap.xml)
